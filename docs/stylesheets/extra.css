@@ -1,0 +1,74 @@
+/* 색: 숲의 짙은 초록과 등불의 노랑 */
+:root > * {
+  --md-primary-fg-color: #2f4a3c;
+  --md-primary-fg-color--light: #4c6b5a;
+  --md-primary-fg-color--dark: #1f3329;
+  --md-primary-bg-color: #ffffff;
+  --md-accent-fg-color: #9a5b00;
+}
+
+[data-md-color-scheme="slate"] {
+  --md-typeset-a-color: #9fd0b3;
+  --md-accent-fg-color: #f0b64d;
+}
+
+/* 한국어 줄바꿈: 낱말 중간에서 끊지 않는다 */
+.md-typeset {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+/* 본문에서 누르면 뜻이 나오는 말 */
+.md-typeset .term {
+  color: inherit;
+  cursor: help;
+  font: inherit;
+  text-align: inherit;
+  text-decoration: underline dotted var(--md-accent-fg-color);
+  text-underline-offset: 0.2em;
+}
+
+.md-typeset .term:hover,
+.md-typeset .term:focus-visible {
+  color: var(--md-accent-fg-color);
+}
+
+/* 뜻 풀이 상자 */
+.term-pop {
+  position: absolute;
+  z-index: 10;
+  box-sizing: border-box;
+  width: max-content;
+  max-width: min(16rem, calc(100vw - 24px));
+  padding: 0.6rem 0.8rem;
+  border: 1px solid var(--md-default-fg-color--lighter);
+  border-radius: 0.3rem;
+  background: var(--md-default-bg-color);
+  color: var(--md-default-fg-color);
+  box-shadow: var(--md-shadow-z2);
+  font-size: 0.7rem;
+  line-height: 1.5;
+  word-break: keep-all;
+}
+
+.term-pop[hidden] {
+  display: none;
+}
+
+.term-pop__name {
+  font-weight: 700;
+}
+
+.term-pop__text {
+  margin: 0.2rem 0 0.4rem;
+}
+
+.term-pop__link {
+  color: var(--md-typeset-a-color);
+}
+
+/* 용어집에서 찾아온 줄 */
+.md-typeset tr.term-target {
+  outline: 2px solid var(--md-accent-fg-color);
+  outline-offset: -2px;
+}

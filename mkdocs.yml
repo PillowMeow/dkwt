@@ -1,0 +1,74 @@
+site_name: Pillow's AM5e
+site_description: Pillow's AM5e
+
+copyright: >-
+  Ars Magica Definitive Edition(Atlas Games)의 내용을 줄여 옮긴 것으로, 원문과 같은 CC BY-SA 4.0을 따릅니다.
+
+theme:
+  name: material
+  language: ko
+  custom_dir: overrides
+  font:
+    text: Noto Sans KR
+    code: Roboto Mono
+  icon:
+    logo: material/lighthouse
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - toc.follow
+    - search.highlight
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: 어둡게 보기
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: 밝게 보기
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+      slugify: !!python/object/apply:pymdownx.slugs.slugify
+        kwds:
+          case: lower
+
+extra_css:
+  - stylesheets/extra.css
+
+extra_javascript:
+  - javascripts/terms.js
+
+nav:
+  - 처음: index.md
+  - 캐릭터:
+      - 시트 읽는 법: characters/index.md
+      - 아이리스: characters/iris.md
+      - 보렘: characters/borem.md
+      - 루아: characters/lua.md
+      - 테네드: characters/tened.md
+      - 리아: characters/lia.md
+  - 규칙:
+      - 규칙 한 장: rules/basics.md
+      - 마법 쓰는 법: rules/magic.md
+  - 세계:
+      - 세계 소개: world/index.md
+      - 둔켈발트와 리메스: world/limes.md
+      - 헤르메스 결사: world/order.md
+  - 용어집: glossary.md
