@@ -19,6 +19,7 @@
 | Confidence | Confidence(자신감) | 포인트 1개를 써서 굴림에 +3 | [3장](https://www.redcap.org/page/Ars_Magica_Definitive_Edition,_Chapter_Three:_Characters) |
 | Covenant | 거점 | 마구스들이 약속으로 묶여 사는 곳 | [1장](https://www.redcap.org/page/Ars_Magica_Definitive_Edition,_Chapter_One:_Introduction) |
 | Season | 계절 | 다운타임의 단위. 계절마다 큰 일 하나 | [10장](https://redcap.org/page/Ars_Magica_Definitive_Edition,_Chapter_Ten:_Long-Term_Events) |
+| gauntlet | 건틀릿 | 도제 졸업 시험 |  |
 
 ## 마법
 
@@ -153,32 +154,3 @@
 | Survival | 생존 | 야외에서 살아남기 |
 | Swim | 수영 | 헤엄치기 |
 | Teaching | 가르치기 | 남을 가르치기 |
-
-## 세계 용어
-
-<div class="no-terms" markdown>
-
-| 한글 | 원어 | 구분 |
-| --- | --- | --- |
-| 에스텐 | Esten | 왕국 |
-| 칼리스 | Calis(=Latin) | 옛 제국, 학문의 언어 |
-| 보니사구스 | Bonisagus | 가문 |
-| 비요르나에르 | Bjornaer | 가문 |
-| 크리아몬 | Criamon | 가문 |
-| 엑스 미스켈라네아 | Ex Miscellanea | 가문 |
-| 플람보 | Flambeau | 가문 |
-| 게르니쿠스 | Guernicus | 가문 |
-| 예르비톤 | Jerbiton | 가문 |
-| 메르케레 | Mercere | 가문 |
-| 메리니타 | Merinita | 가문 |
-| 트레메레 | Tremere | 가문 |
-| 티탈루스 | Tytalus | 가문 |
-| 베르디티우스 | Verditius | 가문 |
-| 디에드네 | Diedne | 멸문 가문 |
-| 트리뷰널 | Tribunal | 결사 지역 회합 |
-| 레드캡 | Redcap | 전령 |
-| 퀘시토르 | Quaesitor | 조사관 |
-| 건틀릿 | Gauntlet | 도제 졸업 시험 |
-| 거점 | Covenant | 마법사 공동체 |
-
-</div>
