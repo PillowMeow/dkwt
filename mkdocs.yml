@@ -58,17 +58,14 @@ extra_javascript:
 nav:
   - 처음: index.md
   - 캐릭터:
-      - 시트 읽는 법: characters/index.md
       - 아이리스: characters/iris.md
       - 보렘: characters/borem.md
       - 루아: characters/lua.md
       - 테네드: characters/tened.md
       - 리아: characters/lia.md
-  - 규칙:
-      - 규칙 한 장: rules/basics.md
-      - 마법 쓰는 법: rules/magic.md
   - 세계:
-      - 세계 소개: world/index.md
-      - 둔켈발트와 리메스: world/limes.md
-      - 헤르메스 결사: world/order.md
-  - 용어집: glossary.md
+      - 세계관 설정: world.md
+      - 리메스 (PC 거점): limes.md
+  - 룰:
+      - 빠른 참조표: quickref.md
+      - 용어집: glossary.md
