@@ -81,7 +81,7 @@
 
 | 테크닉 | 점수 | 남은 경험치 |
 | --- | --- | --- |
-| Creo | 8 |  |
+| Creo | 9 | 3 |
 | Intellego | 2 |  |
 | Muto | 0 |  |
 | Perdo | 0 |  |
@@ -104,16 +104,16 @@
 
 | 주문 | 아츠 | 레벨 | 거리 / 지속 / 대상 | 시전 점수 | 효과 |
 | --- | --- | --- | --- | --- | --- |
-| Clouds of Rain and Thunder | CrAu | 25 | Sight / Concentration / Group | 18 | 번개와 바람을 품은 작은 폭풍을 만든다 |
+| Clouds of Rain and Thunder | CrAu | 25 | Sight / Concentration / Group | 19 | 번개와 바람을 품은 작은 폭풍을 만든다 |
 | Circling Winds of Protection | CrAu (Rego) | 20 | Touch / Concentration / Ind | 15 | 몸을 감싸는 바람. 근접 공격 −3, 투사체 −9 |
-| Charge of the Angry Winds | CrAu | 15 | Voice / Concentration / Ind | 18 | 앞으로 몰아치는 돌풍의 벽으로 쓰러뜨리고 밀어낸다 |
-| Broom of the Winds | CrAu | 15 | Voice / Momentary / Ind | 18 | 회오리로 한 명을 쓰러뜨린다 |
-| Jupiter’s Resounding Blow | CrAu | 10 | Voice / Momentary / Ind | 18 | 천둥소리로 귀를 먹먹하게 한다 |
-| Air’s Ghostly Form | CrAu | 5 | Touch / Diameter / Ind | 18 | 주위에 짙은 안개를 만든다 |
+| Charge of the Angry Winds | CrAu | 15 | Voice / Concentration / Ind | 19 | 앞으로 몰아치는 돌풍의 벽으로 쓰러뜨리고 밀어낸다 |
+| Broom of the Winds | CrAu | 15 | Voice / Momentary / Ind | 19 | 회오리로 한 명을 쓰러뜨린다 |
+| Jupiter’s Resounding Blow | CrAu | 10 | Voice / Momentary / Ind | 19 | 천둥소리로 귀를 먹먹하게 한다 |
+| Air’s Ghostly Form | CrAu | 5 | Touch / Diameter / Ind | 19 | 주위에 짙은 안개를 만든다 |
 | Ward against Rain | ReAu | 10 | Personal / Sun / Ind | 15 | 비를 맞지 않는다 |
 | Wind at the Back | ReAu | 5 | Touch / Special / Ind | 15 | 불고 있는 바람이 따라온다 |
-| Lamp without Flame | CrIg | 10 | Touch / Concentration / Ind | 14 | 흐린 낮만큼 밝은 빛을 만든다 |
-| Palm of Flame | CrIg | 5 | Touch / Concentration / Ind | 14 | 손바닥에 횃불만 한 불꽃을 피운다 |
+| Lamp without Flame | CrIg | 10 | Touch / Concentration / Ind | 15 | 흐린 낮만큼 밝은 빛을 만든다 |
+| Palm of Flame | CrIg | 5 | Touch / Concentration / Ind | 15 | 손바닥에 횃불만 한 불꽃을 피운다 |
 
 레벨 합계 120 / 120
 
@@ -147,3 +147,9 @@
 | Wind at the Back | 돛 모양 놋쇠 조각 |
 | Lamp without Flame | 심지 없는 손톱만 한 등잔 |
 | Palm of Flame | 부싯쇠 |
+
+## 10. 계절 기록
+
+| 연도 (결사력) | 계절 | 한 일 | 얻은 것 |
+| --- | --- | --- | --- |
+| 454 | 봄 | 리메스 장서의 Creo summa (level 15, quality 12) 공부 | Creo 경험치 12. Creo 8 → 9, 남은 경험치 3 |
