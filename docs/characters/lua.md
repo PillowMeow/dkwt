@@ -133,4 +133,17 @@
 | 항목 | 내용 |
 | --- | --- |
 | 인장 | 자신이 만든 마법물체는 특유의 광택을 띤다 |
-| 소지품 | 금속제 인장 (제작품과 연구 성과를 표시하는 데 쓴다). 시전 도구 잡동사니(미정) |
+| 소지품 | 금속제 인장 (제작품과 연구 성과를 표시하는 데 쓴다). 시전 도구 10개 (아래 표) |
+
+| 주문 | 시전 도구 |
+| --- | --- |
+| Clouds of Rain and Thunder | 얇은 구리판 여러 장을 고리에 꿴 것 |
+| Circling Winds of Protection | 안쪽 고리가 헛도는 이중 반지 |
+| Charge of the Angry Winds | 풀무 주둥이 모양의 쇠 대롱 |
+| Broom of the Winds | 나선으로 꼰 철사 |
+| Jupiter’s Resounding Blow | 손가락만 한 망치 |
+| Air’s Ghostly Form | 구멍을 촘촘히 뚫은 주석 원판 |
+| Ward against Rain | 기와처럼 휜 작은 놋쇠판 |
+| Wind at the Back | 돛 모양 놋쇠 조각 |
+| Lamp without Flame | 심지 없는 손톱만 한 등잔 |
+| Palm of Flame | 부싯쇠 |
