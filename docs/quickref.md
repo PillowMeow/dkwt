@@ -213,6 +213,15 @@
 - **Twilight**: 한 사건으로 Warping 2점 이상을 받으면 Twilight Avoidance를 굴린다. 실패하면 Twilight에 빠진다. ([7장](https://www.redcap.org/page/Ars_Magica_Definitive_Edition,_Chapter_Seven:_Hermetic_Magic))
 - **노화**: 35세가 된 뒤 겨울부터 해마다 굴린다. 노화 총계 = 압박 주사위(대실패 없음) + 나이 ÷ 10(올림) − 생활 환경 보정 − Longevity Ritual 보정.
 
+## 돈
+
+화폐 단위는 룰북의 Mythic Pound(파운드)다.
+
+- 1파운드는 은 1파운드로, 평범한 농민의 한 해 수입이다.
+- 일상 거래는 은화로 센다. 은화 한 닢이 1페니이고, 1파운드는 은화 240닢이다.
+- 은화 한 닢이면 에일 열두 잔을 산다.
+- 파운드는 책이나 마법물체 같은 큰 거래에 쓴다.
+
 ## 원문 링크
 
 모두 Project: Redcap의 DE 공개 본문(CC BY-SA 4.0)이다. 장과 보충서 전체 목록은 [변환 현황 목록](https://www.redcap.org/page/Ars_Magica_Open_Content_Conversion_Tracker)에 있다.
