@@ -1,6 +1,6 @@
 # 테네드 (비요르나에르)
 
-상태: 작성 중 · 주력 아츠: Rego, Creo, Animal, Mentem
+상태: 확정 · 주력 아츠: Rego, Creo, Animal, Mentem
 
 ## 1. 기본 정보
 

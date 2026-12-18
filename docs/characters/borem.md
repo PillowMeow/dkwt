@@ -1,6 +1,6 @@
 # 보렘 (보니사구스)
 
-상태: 작성 중 · 주력 아츠: Vim, Muto, Intellego
+상태: 확정 · 주력 아츠: Vim, Muto, Intellego
 
 ## 1. 기본 정보
 
