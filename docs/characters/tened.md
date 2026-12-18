@@ -101,7 +101,7 @@
 
 | 폼 | 점수 | 남은 경험치 |
 | --- | --- | --- |
-| Animal | 8 |  |
+| Animal | 9 | 1 |
 | Aquam | 0 |  |
 | Auram | 0 |  |
 | Corpus | 4 |  |
@@ -120,11 +120,11 @@
 | Confusion of the Numbed Will | ReMe 15 | Eye / Sun / Ind | 12 | 사람을 멍하고 혼란스럽게 만든다 |
 | The Call to Slumber | ReMe 10 | Voice / Momentary / Ind | 12 | 사람을 재움 |
 | Sight of the Transparent Motive | InMe 10 | Eye / Momentary / Ind | 9 | 상대의 동기를 읽음 |
-| Viper’s Gaze | ReAn 15 | Eye / Concentration / Ind | 14 | 눈을 맞춘 동물을 움직일 수 없게 한다 |
-| Panic of the Elephant’s Mouse | ReAn 15 | Eye / Concentration / Ind | 14 | 동물이 대상을 두려워해 달아나게 한다 |
-| Soothe the Ferocious Bear | ReAn 10 | Voice / Momentary / Ind | 14 | 동물을 진정시킨다 |
-| Disguise of the Putrid Aroma | ReAn 5 | Voice / Concentration / Ind | 14 | 동물이 나에게 관심을 잃는다 |
-| Circle of Beast Warding | ReAn 5 | Touch / Ring / Circle | 14 | 보통 짐승이 넘지 못하는 원을 그린다 |
+| Viper’s Gaze | ReAn 15 | Eye / Concentration / Ind | 15 | 눈을 맞춘 동물을 움직일 수 없게 한다 |
+| Panic of the Elephant’s Mouse | ReAn 15 | Eye / Concentration / Ind | 15 | 동물이 대상을 두려워해 달아나게 한다 |
+| Soothe the Ferocious Bear | ReAn 10 | Voice / Momentary / Ind | 15 | 동물을 진정시킨다 |
+| Disguise of the Putrid Aroma | ReAn 5 | Voice / Concentration / Ind | 15 | 동물이 나에게 관심을 잃는다 |
+| Circle of Beast Warding | ReAn 5 | Touch / Ring / Circle | 15 | 보통 짐승이 넘지 못하는 원을 그린다 |
 | Endurance of the Berserkers | ReCo 15 | Personal / Concentration / Ind | 10 | 집중하는 동안 피로와 부상 벌칙을 무시하고, 끝나면 한꺼번에 받는다 |
 
 레벨 합계 115 / 120
@@ -137,7 +137,7 @@
 | 위협 (Piercing Gaze) | 굴림에 +3 |
 | 위험 직감 (Per + Premonitions) | 3 + die |
 | 변화 알아채기 (Per + Awareness) | 5 + die |
-| 마법 저항 (Parma 5 + 폼) | Animal 13, Mentem 11, Corpus 9, 그 외 5 |
+| 마법 저항 (Parma 5 + 폼) | Animal 14, Mentem 11, Corpus 9, 그 외 5 |
 | Soak | 0 |
 | Confidence | 점수 2, 포인트 5 |
 
@@ -147,3 +147,9 @@
 | --- | --- |
 | 인장 | 마법을 쓰면 주변이 약간 어두워진다 |
 | 소지품 | 은목걸이 |
+
+## 10. 계절 기록
+
+| 연도 (결사력) | 계절 | 한 일 | 얻은 것 |
+| --- | --- | --- | --- |
+| 454 | 봄 | 리메스 장서의 Animal tractatus (quality 10) 공부 | Animal 경험치 10. Animal 8 → 9, 남은 경험치 1 |
