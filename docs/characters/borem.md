@@ -97,21 +97,21 @@
 | Imaginem | 0 |  |
 | Mentem | 0 |  |
 | Terram | 0 |  |
-| Vim | 8 |  |
+| Vim | 9 | 2 |
 
 ## 7. 주문
 
 | 주문 | 아츠 | 거리 / 지속 / 대상 | 시전 점수 | 효과 |
 | --- | --- | --- | --- | --- |
-| Mirror of Opposition (Aquam) | MuVi 25 | Voice / Momentary / Ind | 17 | 시전 중인 10레벨 이하 Aquam 주문을 정반대 효과로 뒤집는다 |
-| Mirror of Opposition (Ignem) | MuVi 15 | Voice / Momentary / Ind | 17 | 시전 중인 5레벨 이하 Ignem 주문을 정반대 효과로 뒤집는다 |
-| Shroud Magic | MuVi 10 | Touch / Momentary / Ind | 17 | 시전 중인 20레벨 이하 주문의 인장을 숨기거나 바꾼다 |
-| Wind of Mundane Silence | PeVi 20 | Voice / Momentary / Room | 14 | 방 안에 걸린 마법을 걷어 낸다 |
-| Piercing the Faerie Veil | InVi 20 | Personal / Concentration / Vision | 16 | 요정 영역의 경계를 꿰뚫어봄 |
-| The Invisible Eye Revealed | InVi 10 | Personal / Concentration / Touch | 16 | 자신을 보는 20레벨 이하 Intellego 마법을 느낀다 |
-| Scales of the Magical Weight | InVi 5 | Touch / Momentary / Ind | 16 | vis의 양을 잰다 |
-| Sense the Nature of Vis | InVi 5 | Touch / Momentary / Ind | 16 | vis가 어느 아츠의 것인지 알아냄 |
-| Sense of Magical Power | InVi 2 | Touch / Momentary / Ind | 16 | 지금 Aura 안에 있는지 알아냄 |
+| Mirror of Opposition (Aquam) | MuVi 25 | Voice / Momentary / Ind | 18 | 시전 중인 10레벨 이하 Aquam 주문을 정반대 효과로 뒤집는다 |
+| Mirror of Opposition (Ignem) | MuVi 15 | Voice / Momentary / Ind | 18 | 시전 중인 5레벨 이하 Ignem 주문을 정반대 효과로 뒤집는다 |
+| Shroud Magic | MuVi 10 | Touch / Momentary / Ind | 18 | 시전 중인 20레벨 이하 주문의 인장을 숨기거나 바꾼다 |
+| Wind of Mundane Silence | PeVi 20 | Voice / Momentary / Room | 15 | 방 안에 걸린 마법을 걷어 낸다 |
+| Piercing the Faerie Veil | InVi 20 | Personal / Concentration / Vision | 17 | 요정 영역의 경계를 꿰뚫어봄 |
+| The Invisible Eye Revealed | InVi 10 | Personal / Concentration / Touch | 17 | 자신을 보는 20레벨 이하 Intellego 마법을 느낀다 |
+| Scales of the Magical Weight | InVi 5 | Touch / Momentary / Ind | 17 | vis의 양을 잰다 |
+| Sense the Nature of Vis | InVi 5 | Touch / Momentary / Ind | 17 | vis가 어느 아츠의 것인지 알아냄 |
+| Sense of Magical Power | InVi 2 | Touch / Momentary / Ind | 17 | 지금 Aura 안에 있는지 알아냄 |
 
 레벨 합계 112 / 120
 
@@ -121,7 +121,7 @@
 | --- | --- |
 | 마법 감지 (Per + Magic Sensitivity) | 3 + die |
 | Muto Vim 동시 시전 (Int + Concentration) | 5 + die, 난이도 9 |
-| 마법 저항 (Parma 5 + 폼 − Magic Sensitivity 1) | Vim 12, 그 외 4 |
+| 마법 저항 (Parma 5 + 폼 − Magic Sensitivity 1) | Vim 13, 그 외 4 |
 | Soak | 1 |
 | Confidence | 점수 1, 포인트 3 |
 
@@ -131,3 +131,9 @@
 | --- | --- |
 | 인장 | 마법을 쓰면 잎이 나타났다가 서서히 흩어진다 |
 | 소지품 | 펜과 노트 |
+
+## 10. 계절 기록
+
+| 연도 (결사력) | 계절 | 한 일 | 얻은 것 |
+| --- | --- | --- | --- |
+| 454 | 봄 | 리메스 장서의 Vim tractatus (quality 11) 공부 | Vim 경험치 11. Vim 8 → 9, 남은 경험치 2 |

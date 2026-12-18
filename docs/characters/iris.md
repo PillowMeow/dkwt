@@ -89,7 +89,7 @@
 | 폼 | 점수 | 남은 경험치 |
 | --- | --- | --- |
 | Animal | 0 |  |
-| Aquam | 7 |  |
+| Aquam | 8 | 2 |
 | Auram | 0 |  |
 | Corpus | 0 |  |
 | Herbam | 0 |  |
@@ -103,16 +103,16 @@
 
 | 주문 | 아츠 | 레벨 | 거리 / 지속 / 대상 | 시전 점수 | 효과 |
 | --- | --- | --- | --- | --- | --- |
-| The Brook’s Own Mead | MuAq | 5 | Touch / Sun / Ind | 14 | 물 한 잔을 다른 자연 음료로 바꾼다 |
-| A Like Cup for Every Guest | MuAq | 15 | Touch / Sun / Group | 14 | 한 상의 잔 전부를 다른 음료로 바꾼다 |
-| Jest of the Azure Froth | MuAq | 10 | Touch / Sun / Ind | 14 | 물을 부자연스러운 액체로 바꾼다 |
+| The Brook’s Own Mead | MuAq | 5 | Touch / Sun / Ind | 15 | 물 한 잔을 다른 자연 음료로 바꾼다 |
+| A Like Cup for Every Guest | MuAq | 15 | Touch / Sun / Group | 15 | 한 상의 잔 전부를 다른 음료로 바꾼다 |
+| Jest of the Azure Froth | MuAq | 10 | Touch / Sun / Ind | 15 | 물을 부자연스러운 액체로 바꾼다 |
 | Stillness Within the Cup | PeMe | 10 | Personal / Sun / Ind | 12 | 자신의 감정을 가라앉힌다 |
 | Calm the Motion of the Heart | PeMe | 15 | Voice / Momentary / Ind | 12 | 남의 감정 하나를 없앤다. 그 감정이 자연히 다시 생길 수 있다 |
 | The Steaming Cup | CrIg | 5 | Touch / Diameter / Ind | 11 | 물체를 만지면 뜨거울 만큼 데운다 |
 | Touch of the Boiling Kettle | CrIg | 10 | Touch / Diameter / Ind | 11 | 물이 끓을 만큼 데운다 |
-| The Spring that Fills the Empty Cup | CrAq | 5 | Touch / Sun / Ind | 13 | 그릇에 물을 채움 |
-| The Taste Known Before the Tongue | InAq | 4 | Touch / Momentary / Ind | 8 | 액체의 ‘자연적인’ 성질을 알아냄 |
-| Secret Held in the Cup | InAq | 10 | Touch / Momentary / Ind | 8 | 액체의 ‘마법적인’ 성질을 알아냄 |
+| The Spring that Fills the Empty Cup | CrAq | 5 | Touch / Sun / Ind | 14 | 그릇에 물을 채움 |
+| The Taste Known Before the Tongue | InAq | 4 | Touch / Momentary / Ind | 9 | 액체의 ‘자연적인’ 성질을 알아냄 |
+| Secret Held in the Cup | InAq | 10 | Touch / Momentary / Ind | 9 | 액체의 ‘마법적인’ 성질을 알아냄 |
 
 레벨 합계 89 / 120
 
@@ -121,7 +121,7 @@
 | 항목 | 값 |
 | --- | --- |
 | 사람 구슬리기 (Com + Charm + Puissant) | 6 + die |
-| 마법 저항 (Parma 5 + 폼) | Aquam 12, Mentem 11, Ignem 10, 그 외 5 |
+| 마법 저항 (Parma 5 + 폼) | Aquam 13, Mentem 11, Ignem 10, 그 외 5 |
 | Soak | 1 |
 | Confidence | 점수 1, 포인트 3 |
 
@@ -131,3 +131,9 @@
 | --- | --- |
 | 인장 | 마법을 쓰면 머리카락 끝이 잠깐 푸르게 빛난다 |
 | 소지품 | 자그마한 잔 |
+
+## 10. 계절 기록
+
+| 연도 (결사력) | 계절 | 한 일 | 얻은 것 |
+| --- | --- | --- | --- |
+| 454 | 봄 | 리메스 장서의 Aquam tractatus (quality 10) 공부 | Aquam 경험치 10. Aquam 7 → 8, 남은 경험치 2 |
