@@ -1,5 +1,9 @@
 # 둔켈발트 캠페인
 
+## 연대기
+
+- [연대기](chronicle.md)
+
 ## 캐릭터
 
 - [아이리스 (예르비톤)](characters/iris.md)

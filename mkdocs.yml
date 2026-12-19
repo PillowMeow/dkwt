@@ -57,6 +57,7 @@ extra_javascript:
 
 nav:
   - 처음: index.md
+  - 연대기: chronicle.md
   - 캐릭터:
       - 아이리스: characters/iris.md
       - 보렘: characters/borem.md
