@@ -84,7 +84,7 @@
 | Intellego | 7 |  |
 | Muto | 8 |  |
 | Perdo | 5 |  |
-| Rego | 0 |  |
+| Rego | 1 | 1 |
 
 | 폼 | 점수 | 남은 경험치 |
 | --- | --- | --- |
@@ -112,6 +112,7 @@
 | Scales of the Magical Weight | InVi 5 | Touch / Momentary / Ind | 17 | vis의 양을 잰다 |
 | Sense the Nature of Vis | InVi 5 | Touch / Momentary / Ind | 17 | vis가 어느 아츠의 것인지 알아냄 |
 | Sense of Magical Power | InVi 2 | Touch / Momentary / Ind | 17 | 지금 Aura 안에 있는지 알아냄 |
+| Aegis of the Hearth | ReVi 20 (의식) | Touch / Year / Boundary | 12 | 거점 경계에 1년 가는 결계를 친다. 걸 때마다 vis 4폰 |
 
 레벨 합계 112 / 120
 
@@ -136,4 +137,5 @@
 
 | 연도 (결사력) | 계절 | 한 일 | 얻은 것 |
 | --- | --- | --- | --- |
-| 454 | 봄 | 리메스 장서의 Vim tractatus (quality 11) 공부 | Vim 경험치 11. Vim 8 → 9, 남은 경험치 2 |
+| 454 | 봄 | Vim tractatus (Q11) | Vim 8 → 9 |
+| 454 | 여름 | Aegis of the Hearth Lab Text | Aegis of the Hearth 습득, Rego 0 → 1 (노출) |

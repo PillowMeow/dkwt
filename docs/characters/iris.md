@@ -58,7 +58,7 @@
 | Latin | 4 | 50 |
 | Magic Theory | 3 | 30 |
 | Craft (양조) | 3 | 30 |
-| Charm | 2 (+2 Puissant) | 15 |
+| Charm | 2 (+2 Puissant) | 17 |
 | Area Lore (고향 개울가) | 2 | 15 |
 | Etiquette | 2 | 15 |
 | Bargain | 2 | 15 |
@@ -80,7 +80,7 @@
 
 | 테크닉 | 점수 | 남은 경험치 |
 | --- | --- | --- |
-| Creo | 5 |  |
+| Creo | 5 | 5 |
 | Intellego | 0 |  |
 | Muto | 6 |  |
 | Perdo | 5 |  |
@@ -136,4 +136,5 @@
 
 | 연도 (결사력) | 계절 | 한 일 | 얻은 것 |
 | --- | --- | --- | --- |
-| 454 | 봄 | 리메스 장서의 Aquam tractatus (quality 10) 공부 | Aquam 경험치 10. Aquam 7 → 8, 남은 경험치 2 |
+| 454 | 봄 | Aquam tractatus (Q10) | Aquam 7 → 8 |
+| 454 | 여름 | 모험 | Creo +5, Charm +2 |

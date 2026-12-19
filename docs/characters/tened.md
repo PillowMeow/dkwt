@@ -59,7 +59,7 @@
 | 에스텐어 (모국어) | 5 | 75 |
 | Latin | 4 | 50 |
 | Charm | 4 | 50 |
-| Magic Theory | 3 | 30 |
+| Magic Theory | 3 | 40 |
 | Awareness | 3 | 30 |
 | Folk Ken | 3 | 30 |
 | Stealth | 3 | 30 |
@@ -152,4 +152,5 @@
 
 | 연도 (결사력) | 계절 | 한 일 | 얻은 것 |
 | --- | --- | --- | --- |
-| 454 | 봄 | 리메스 장서의 Animal tractatus (quality 10) 공부 | Animal 경험치 10. Animal 8 → 9, 남은 경험치 1 |
+| 454 | 봄 | Animal tractatus (Q10) | Animal 8 → 9 |
+| 454 | 여름 | Magic Theory summa (L4 Q10) | Magic Theory +10 |

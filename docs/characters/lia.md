@@ -81,7 +81,7 @@
 
 | 테크닉 | 점수 | 남은 경험치 |
 | --- | --- | --- |
-| Creo | 7 |  |
+| Creo | 8 | 4 |
 | Intellego | 1 |  |
 | Muto | 3 |  |
 | Perdo | 0 |  |
@@ -96,7 +96,7 @@
 | Herbam | 0 |  |
 | Ignem | 0 |  |
 | Imaginem | 4 |  |
-| Mentem | 7 |  |
+| Mentem | 8 | 4 |
 | Terram | 5 |  |
 | Vim | 1 |  |
 
@@ -104,12 +104,12 @@
 
 | 주문 | 아츠 | 레벨 | 거리 / 지속 / 대상 | 시전 점수 | 효과 |
 | --- | --- | --- | --- | --- | --- |
-| Lash of the Remembered Wound | CrMe (포커스) | 20 | Eye / Diam / Ind | 24 | 리아의 고통 기억을 상대가 자기 것처럼 다시 겪는다. 약 2분 동안 모든 굴림 −3이고, 맞는 성격 특성 굴림으로 난이도 9를 넘지 못하면 행동하지 못한다 |
-| Shudder of the Old Fear | CrMe (포커스) | 10 | Eye / Diam / Ind | 24 | 리아의 오래된 공포를 심는다. 맞는 성격 특성 굴림으로 난이도 9를 넘지 못하면 얼어붙거나 달아난다 |
-| Panic of the Trembling Heart | CrMe (포커스) | 15 | Eye / Sun / Ind | 24 | 특정 대상에 대한 압도적인 공포를 심는다 |
-| Weight of a Thousand Hells | CrMe (포커스) | 25 | Eye / Moon / Ind | 24 | 끝없는 절망과 고통. 맞는 성격 특성 굴림 −5, 생각이 필요한 굴림 −2 |
-| Words of the Unbroken Silence | CrMe | 10 | Sight / Mom / Ind | 17 | 상대의 마음에 두 마디를 전한다 |
-| Sight of the Transparent Motive | InMe | 10 | Eye / Mom / Ind | 11 | 상대를 가장 강하게 움직이는 동기를 읽는다 |
+| Lash of the Remembered Wound | CrMe (포커스) | 20 | Eye / Diam / Ind | 27 | 리아의 고통 기억을 상대가 자기 것처럼 다시 겪는다. 약 2분 동안 모든 굴림 −3이고, 맞는 성격 특성 굴림으로 난이도 9를 넘지 못하면 행동하지 못한다 |
+| Shudder of the Old Fear | CrMe (포커스) | 10 | Eye / Diam / Ind | 27 | 리아의 오래된 공포를 심는다. 맞는 성격 특성 굴림으로 난이도 9를 넘지 못하면 얼어붙거나 달아난다 |
+| Panic of the Trembling Heart | CrMe (포커스) | 15 | Eye / Sun / Ind | 27 | 특정 대상에 대한 압도적인 공포를 심는다 |
+| Weight of a Thousand Hells | CrMe (포커스) | 25 | Eye / Moon / Ind | 27 | 끝없는 절망과 고통. 맞는 성격 특성 굴림 −5, 생각이 필요한 굴림 −2 |
+| Words of the Unbroken Silence | CrMe | 10 | Sight / Mom / Ind | 19 | 상대의 마음에 두 마디를 전한다 |
+| Sight of the Transparent Motive | InMe | 10 | Eye / Mom / Ind | 12 | 상대를 가장 강하게 움직이는 동기를 읽는다 |
 | Cloak of the Mossy Wall | MuIm | 10 | Per / Sun / Ind | 10 | 모습·소리·냄새가 뒤 배경에 맞춰 바뀐다. 투명해지지는 않는다 |
 | Ward of the Turned Iron | ReTe | 20 | Per / Diam / Ind | 14 | 약 2분 동안 흙·돌·쇠붙이가 몸에 닿지 못한다. 칼날·화살촉·돌은 튕겨 내지만 나무 몽둥이는 막지 못한다 |
 
@@ -119,7 +119,7 @@
 
 | 항목 | 값 |
 | --- | --- |
-| 마법 저항 (Parma 5 + 폼) | 5 + 폼. Mentem 12, Terram 10, Imaginem 9, Vim 6 |
+| 마법 저항 (Parma 5 + 폼) | 5 + 폼. Mentem 13, Terram 10, Imaginem 9, Vim 6 |
 | Soak | +3. Size −1이라 상처 구간이 4점 단위 |
 | Confidence | 점수 1, 포인트 3 |
 
@@ -129,3 +129,10 @@
 | --- | --- |
 | 인장 | 마법을 쓰면 공기가 습해진다 |
 | 소지품 | 뭉툭한 바늘 |
+
+## 10. 계절 기록
+
+| 연도 (결사력) | 계절 | 한 일 | 얻은 것 |
+| --- | --- | --- | --- |
+| 454 | 봄 | Mentem summa (L12 Q12) | Mentem 7 → 8 |
+| 454 | 여름 | Creo summa (L15 Q12) | Creo 7 → 8 |
