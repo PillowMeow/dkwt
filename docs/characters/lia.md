@@ -27,7 +27,7 @@
 | 성격 특성 | 점수 |
 | --- | --- |
 | 사람을 믿기 힘듦 | +3 |
-| 사람을 과도하게 믿음 | +2 |
+| 그럼에도 자신에게 잘해주는 사람을 믿고 싶어함 | +2 |
 | 동물을 좋아함 | +2 |
 
 ## 3. 능력치
@@ -43,6 +43,14 @@
 | The Gift | Special | 마법을 쓸 수 있음 | 0 |
 | Hermetic Magus | Social Status | 헤르메스 결사의 마법사 (Parma Magica를 배울 수 있음) | 0 |
 | The Enigma | Minor, Hermetic | 꿈·수수께끼·환영·신비한 상황을 이해하는 굴림에 Enigmatic Wisdom을 더함. Twilight에 더 자주 들지만 더 잘 견딤 | 0 (Criamon 무료) |
+| Animal Ken | Minor, Supernatural | 동물과 사람처럼 대화할 수 있음. 기술 Animal Ken 1을 받음 | +1 |
+| Second Sight | Minor, Supernatural | 투명화·환영·변장을 꿰뚫어 보고, 영체와 레지오 경계를 봄. 기술 Second Sight 1을 받음 | +1 |
+| Clear Thinker | Minor, General | 거짓말·혼란·정신 흐리기·속임수에 저항하는 굴림에 +3 | +1 |
+| Minor Magical Focus (고통과 공포를 남에게 심기) | Minor, Hermetic | 포커스 안의 시전·연구실 총계에 해당 아츠 중 가장 낮은 점수를 두 번 더함 | +1 |
+| Cautious Sorcerer | Minor, Hermetic | 시전과 연구실 작업에서 대실패 주사위 3개 감소. 1개 아래로는 줄이지 못하고, 숙달보다 먼저 적용 | +1 |
+| Driven (세계가 환상이 아님을 증명하기) | Minor, Personality | 삶을 이끄는 큰 목표가 있고, 이루면 곧 다음 목표로 넘어감 | -1 |
+| Twilight Prone | Major, Hermetic | 대실패 한 번만으로도 Twilight 저항 굴림을 함 | -3 |
+| Small Frame | Minor, General | Size −1. 상처 구간이 4점 단위가 됨 | -1 |
 
 ## 5. 기술
 
