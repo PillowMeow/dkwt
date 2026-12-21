@@ -84,7 +84,7 @@
 | Intellego | 0 |  |
 | Muto | 6 |  |
 | Perdo | 5 |  |
-| Rego | 0 |  |
+| Rego | 6 |  |
 
 | 폼 | 점수 | 남은 경험치 |
 | --- | --- | --- |
@@ -138,3 +138,4 @@
 | --- | --- | --- | --- |
 | 454 | 봄 | Aquam tractatus (Q10) | Aquam 7 → 8 |
 | 454 | 여름 | 모험 | Creo +5, Charm +2 |
+| 454 | 가을 | Rego summa (L6 Q21) | Rego 0 → 6 |

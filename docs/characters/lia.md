@@ -59,7 +59,7 @@
 | 에스텐어 (모국어) | 5 | 75 |
 | Latin | 4 | 50 |
 | Concentration (시간 세기) | 4 | 50 |
-| Magic Theory | 3 | 30 |
+| Magic Theory | 3 | 32 |
 | Awareness | 3 | 30 |
 | Animal Ken | 2 | 15 (1은 미덕으로 받음) |
 | Second Sight | 2 | 15 (1은 미덕으로 받음) |
@@ -112,6 +112,7 @@
 | Sight of the Transparent Motive | InMe | 10 | Eye / Mom / Ind | 12 | 상대를 가장 강하게 움직이는 동기를 읽는다 |
 | Cloak of the Mossy Wall | MuIm | 10 | Per / Sun / Ind | 10 | 모습·소리·냄새가 뒤 배경에 맞춰 바뀐다. 투명해지지는 않는다 |
 | Ward of the Turned Iron | ReTe | 20 | Per / Diam / Ind | 14 | 약 2분 동안 흙·돌·쇠붙이가 몸에 닿지 못한다. 칼날·화살촉·돌은 튕겨 내지만 나무 몽둥이는 막지 못한다 |
+| Memory of the Distant Dream | CrMe | 20 | Eye / Sun / Ind | 19 | 가짜 기억 하나를 통째로 심는다. 곰곰이 따져 보면 Int 굴림 난이도 9로 알아챈다. 지속이 끝나면 기억은 사라진다 |
 
 레벨 합계 120
 
@@ -136,3 +137,4 @@
 | --- | --- | --- | --- |
 | 454 | 봄 | Mentem summa (L12 Q12) | Mentem 7 → 8 |
 | 454 | 여름 | Creo summa (L15 Q12) | Creo 7 → 8 |
+| 454 | 가을 | Memory of the Distant Dream Lab Text | Memory of the Distant Dream 습득, Magic Theory +2 (노출) |

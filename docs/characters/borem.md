@@ -54,7 +54,7 @@
 | --- | --- | --- |
 | 에스텐어 (모국어) | 5 | 75 (어린 시절) |
 | Latin | 4 | 50 (견습) |
-| Magic Theory | 3 (+2 Puissant) | 30 (견습) |
+| Magic Theory | 3 (+2 Puissant) | 40 |
 | Profession: Scribe | 3 | 30 (견습 전) |
 | Teaching | 3 | 30 (견습 전) |
 | Concentration | 2 | 15 (견습) |
@@ -139,3 +139,4 @@
 | --- | --- | --- | --- |
 | 454 | 봄 | Vim tractatus (Q11) | Vim 8 → 9 |
 | 454 | 여름 | Aegis of the Hearth Lab Text | Aegis of the Hearth 습득, Rego 0 → 1 (노출) |
+| 454 | 가을 | Magic Theory summa (L4 Q10) | Magic Theory +10 |
